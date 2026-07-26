@@ -52,11 +52,6 @@ ai-chat-assistant/
 ├── .env.example
 ├── .gitignore
 ├── README.md
-│
-├── assets/
-│   ├── screenshots/
-│   └── demo/
-│
 └── demo_video/
     └── AI_Chat_Assistant.mp4
 ```
