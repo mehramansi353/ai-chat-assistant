@@ -1,0 +1,15 @@
+{
+    "provider": "openai",
+    "openai":{
+        "model": "gpt-4o-mini",
+        "temparature": 0.7,
+        "top_p": 0.9,
+        "max_tokens": 200
+    },
+    "gemini":{
+        "model": "gemini-3.5-flash",
+        "temparature": 0.6,
+        "top_p": 0.8,
+        "max_tokens": 300
+    }
+}
